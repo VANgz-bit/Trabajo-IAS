@@ -1,0 +1,440 @@
+/*
+Archivo: style.css
+Proyecto: Sitio Web IAS
+Descripción: Estilos generales para todas las páginas
+*/
+/* ===== PALETA DE COLORES ===== */
+
+/* === COLORES PRINCIPALES === */
+/* color-primary: #6EA62B;        → verde principal */
+/* color-primary-dark: #4F7D1F;   → verde oscuro */
+/* color-primary-light: #A8CF5A;  → verde claro */
+
+/*  COLORES SECUNDARIOS === */
+/* color-secondary: #7F9B6A;      → verde grisaceo */
+/* color-neutral-light: #F2F4F1;  → gris muy claro */
+/* color-neutral-medium: #6B6B6B; → gris medio */
+
+/* === COLOR DE ACENTO === */
+/* color-accent: #D4C21A;         → amarillo dorado */
+/* color-accent-light: #E8DC6A;   → amarillo claro */
+
+/* === COLORES DE TEXTO === */
+/* color-text-primary: #2E2E2E;   → casi negro */
+/* color-text-secondary: #6B6B6B; → gris */
+/* color-text-light: #FFFFFF;     → blanco */
+
+/* === COLORES DE FONDO === */
+/* color-bg-main: #FFFFFF;        → blanco puro */
+/* color-bg-soft: #F2F4F1;        → gris suave */
+
+
+*{
+    padding: 0;
+    margin: 0;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+body{
+    background: url(/assets/img/Fondo\ abstracto\ en\ tonos\ grises.png);
+    width: 100%;
+    height: 100dvh;
+}
+
+  /* ===== desarrollo de los headers compartidos===== */
+
+/*le damos un fondo gradien al header de las 4 paginas*/
+.header{
+    background: linear-gradient(#6EA62B 20%, #A8CF5A 40%);
+}
+
+/*centramos y alineamos el h1*/
+.h1-principal{
+    text-align: center;
+    padding: 16px;
+    color: #FFFFFF;
+}
+
+
+/*tambien centramos y alineamos el h2*/
+.h2-principal{ 
+    text-align: center;
+    padding: 8px;
+    color: #2E2E2E;
+}
+
+/*le damos un fondo reluciente y centramos los enlaces que contiene*/
+.nav_bar{
+    background-color: #F2F4F1;
+    padding: 15px;
+    text-align: center;
+}
+
+
+/*le damos mejore diseño a los links*/
+.link{
+    text-decoration: none;
+    color: #4F7D1F;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin: 10px;
+    padding: 7px;
+    border-bottom: 3px solid #D4C21A ;
+    border-radius: 5px;
+    box-shadow: 10px 5px 5px #6B6B6B;
+}
+
+/*invertimos los colores cuando el mouse este encima del link del nav*/
+.link:hover{
+    background-color: #E8DC6A;
+    color: #F2F4F1;
+    border-bottom: 3px solid #6EA62B;
+}
+
+/* ===== DESARROLLO DE MAIN  COMPATIDOS===== */
+
+/*definimos elancho del main y le damos sombra*/
+.main{
+    width: 80%;
+    height: auto;
+    margin: auto;
+    margin-top: 30px;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 1px 0px 20px #7F9B6A;
+    position: relative; /*el aside de la pagina funciones se va a enganchar por esta caja para la posision absoluta*/
+    background-color: #F2F4F1;
+}
+
+/*le damos color a todos los h2 exceptuando los del header*/
+
+h2{ /* este h2 esta en las cuatro paginas y compartiran estilos*/
+    color: #D4C21A;
+}
+/*====================== desarrollo de la pagina (INCIO) partes especificas*===============*/
+
+
+.section-1{  /*section 1 de la pagina de inicio*/
+    width: 100%;
+}
+
+/* le damos estilo al primer titulo y lo movemos mas ala derecha*/
+.h1-s1{
+    letter-spacing: 1px;
+    color: #2E2E2E;
+    margin-bottom: 10px;
+}
+
+
+.descripcion-ias{
+    color: #6B6B6B;
+    font-weight: 700;
+}
+
+/* indicamos que elcontenedor de la imagen ocupara el 100% doisponible y que la imagen se centrara*/
+.figure1{
+    width: 100%;
+    min-height: 50px;
+    text-align: center;
+}
+
+/*indicamos que la imagen que se encuentra dentro del figure tendra solo el 50 disponible de su contenedor*/
+.img-ias{
+    width: 50%;
+    height: 10%;
+}
+
+/*le damos una descripcion a la imagen y definimos el color */
+figcaption{
+    color: #D4C21A;
+    font-weight: 700;
+}
+/*====================== FIN del desarrollo de la pagina (INICIO)===============*/
+
+
+/*====================== desarrollo de la pagina (sobre ias) partes especificas*===============*/
+
+/*le damos vordes coloridos y redondeados a laetiqueta que contiene mision y vision */
+.section-3{
+    padding: 12px;
+    border-radius: 10px;
+    margin: 20px 0 20px 0;
+    background-color: #F2F4F1;
+}
+
+/* separamos todos los parrafos que se encuewntren en elsection*/
+.p-s2{
+    margin: 20px 0 20px 0;
+}
+
+.h2-section3{
+    margin: 0 0 12px 0;
+}
+
+.section-3{
+    padding: 12px;
+    border-radius: 10px;
+    margin: 20px 0 20px 0;
+}
+
+.articulo1, .articulo2{
+    background-color: #F2F4F1;
+    padding: 15px;
+    margin-bottom: 16px;
+    border-left: 7px solid #6EA62B;
+    border-radius: 10px;
+    border-bottom: #2e2e2e4d 1px solid;
+    border-top: #2e2e2e4d 1px solid;
+    border-right: #2e2e2e4d 1px solid;
+}
+
+
+/*=========== tabla section ==============*/
+/* definimos el desplazamiento horizontal de la tabla y lo centramos y sus items tambien dandole estilos a lavez*/
+table{
+    width: 70%;
+    margin: auto;
+    box-shadow: 1px 1px 10px #6B6B6B;
+    border-radius: 4px;
+    padding: 15px;
+    background-color: #F2F4F1;
+    text-align: left;
+    height: 300px;
+}
+
+th{
+    padding: 5px 0px 7px 0px; 
+    border-bottom: 1px solid #2E2E2E;
+}
+
+td{
+    padding: 5px 0px 7px 0px;
+    border-bottom: 1px solid #2E2E2E;
+}
+/*=========== fin tabla section ==============*/
+/*====================== fin desarrollo de la pagina (sobre ias) ===============*/
+
+
+/*====================== inicio desarrollo de la pagina (funciones) partes especificas*===============*/
+
+.contenedor-bloque{ /* contine todo el main excepto el aside para poder controla mejor ambas partes su despalzamiento horizontal*/
+    width: 60%;
+}
+
+/*unicamente a este h2 le movemos a la dercha 12 px*/
+.titular{
+    margin-left: 12px;
+} 
+
+/* le quitamos estilos predeterminados */
+.list{
+    list-style: none;
+}
+
+/*a cada list que exista en esta pagina y las demas -> tendran el mismo diseño que esta lista*/
+.list-item{
+    border-left: 4px solid #4F7D1F;
+    border-radius: 5px;
+    margin: 15px ;
+    background-color: #F2F4F1;
+}
+
+
+.p-item{
+    margin-left: 5px;
+}
+
+.strong-p{
+    color: #6EA62B;
+}
+
+.list-o{
+    padding: 10px;
+}
+
+.list-o li::marker{  /*le modificamos el color al color del enumerador del ol con un pseudo elemento*/
+    color: #D4C21A;
+    font-weight: 800;
+}
+
+.figure2{
+    width: 80%;
+    margin: auto;
+}
+
+.figure2 img{
+    border-radius: 10px;
+    width: 100%;
+}
+
+/*=================== desarrollo aside =================*/
+
+/* movemos y le damos estilos al asi ademas de darle medidas*/
+.aside{
+    border: 1px solid #2e2e2e13;
+    background-color: #F2F4F1;
+    border-radius: 10px;
+    padding: 10px;
+    width: 32%;
+    height: 94%;
+    position: absolute; /*el aside va a depender de la posiscion del main */
+    right: 3%;
+    top: 3%;
+    overflow: auto;
+}
+
+.p-aside{
+    margin-bottom: 7px;
+}
+/*=================== fin desarrollo aside =================*/
+
+/*====================== fin del desarrollo de la pagina (funciones) ==============*/
+
+/*====================== desarrollo de la pagina (contactos) partes especificas==============*/
+
+span,h4{
+    color: #4F7D1F;
+    margin-left: 10px;
+}
+
+h4 ~ p{
+    margin-left: 10px ;
+}
+
+h4  a{
+    text-decoration: none;
+    color: #48e;
+}
+
+
+/* desarrollo del details y summary junto con el control de imagen */
+.contenedor-details{
+    margin-top: 50px;
+    width: 100%;
+}
+
+/*le damos despalzamiento horizontal y lo centramoscon margin*/
+details{
+    background-color: #F2F4F1;
+    width: 70%;
+    margin: auto;
+    border: 1px solid #6b6b6b3f;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+
+summary{
+    color: #2E2E2E;
+    font-weight: 600;
+}
+
+/* selector hermano adyacente modificamos elprimero ul que venga despues de un sumarry para quietar 
+ estilos predeterminados */
+summary + ul{
+    list-style: none;
+    padding: 8px;
+}
+
+ul li{
+    margin-bottom: 8px;
+}
+
+/*=========== control de imagen ===================*/
+
+.section-img{
+    margin-top: 40px;
+    border: 1px solid #6b6b6b44; 
+    padding: 30px;
+}
+
+
+/*===============================Desarrollo del formulario=======================================*/
+
+/*le damos estilo al form y lo centramos */
+form{
+    background-color: #F2F4F1;
+    border-top: 7px solid #6EA62B;
+    border-bottom: 5px solid #6EA62B;
+    border-radius: 10px;
+    max-width: 40%; /*maximo que se extendera */
+    margin: auto;
+    padding: 14px 12px;
+    box-shadow: 10px 12px 16px #2E2E2E;
+}
+
+
+/*lo movemos a la derecha un poco*/
+label{
+    color: #D4C21A;
+    font-weight: 600;
+    font-size: 18px;
+}
+
+
+/*importante: el text area nesecita compartir estilos con los inputs*/
+input, textarea{
+    width: 100%;
+    padding: 6px 0 6px 2px;
+    border: 1px solid #6EA62B;
+    border-radius: 8px;
+    background-color: #90cf8827;
+    outline-color: #D4C21A;
+}
+
+/*estilos propios deltextarea*/
+textarea{
+    resize: none;
+    max-height: 200px;
+    min-height: 100px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+
+.contenedor-select{ /*Contendor del select para controlar su desplazamiento en el layaut*/
+    width: 100%;
+    padding: 12px;
+    text-align: start;
+}
+
+.contenedor{ /*contenedor del boton para tener mas control sin desborde */
+    width: 100%;
+    text-align: end;
+}
+
+/*estilos y despalzamientos del boton*/
+button{
+    margin-right: 20px;
+    background-color: #48e;
+    padding: 7px ;
+    border-radius: 10px;
+    color: #F2F4F1;
+    border: 1px solid #6B6B6B;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/*pseudo clase para el boton al ser presionado*/
+button:active{
+    background-color: #A8CF5A;
+}
+
+/*=============================== fin Desarrollo del formulario=======================================*/
+/*=============  desarrollo de los footers compartidos=======================*/
+/*distibucion y estilos del footer*/
+.footer{
+    margin-top: 30px;
+    height: 100px;
+    border: 1px solid;
+    background-color: #4F7D1F;
+}
+
+.footer-texto{
+    color: #F2F4F1;
+    text-align: center;
+    margin-top: 3%;
+}
+
+strong{
+    color: #D4C21A;
+}
