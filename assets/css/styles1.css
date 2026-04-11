@@ -41,6 +41,14 @@ body{
     height: 100dvh;
 }
 
+/*================== contanedor de elementos body ==========================*/
+
+.contendor{
+    display: grid;
+    grid-template-columns: auto auto 1fr auto;
+    min-height: 100dvh;
+}
+
   /* ===== desarrollo de los headers compartidos===== */
 
 /*le damos un fondo gradien al header de las 4 paginas*/
