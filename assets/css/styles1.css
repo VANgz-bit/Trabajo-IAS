@@ -33,6 +33,7 @@ Descripción: Estilos generales para todas las páginas
     padding: 0;
     margin: 0;
     font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    box-sizing: border-box;
 }
 
 body{
@@ -74,11 +75,42 @@ body{
 /*le damos un fondo reluciente y centramos los enlaces que contiene*/
 .nav_bar{
     background-color: #F2F4F1;
-    padding: 15px;
-    text-align: center;
 }
 
+.list-nav {
+    background-color: #F2F4F1;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    padding: 4px;
+    height: auto;
+    gap: 25px;
+}
 
+.list-item-nav {
+    height: auto;
+    list-style: none;
+}
+
+.link-items {
+    border-radius: 10px;
+    border-top: 1px solid #6b6b6b44;
+    border-bottom: 3px solid #4F7D1F;
+    padding: 8px;
+    color: #D4C21A;
+    letter-spacing: 1px;
+    font-weight: 600;
+    text-decoration: none;
+    display: block;
+}
+
+.link-items:hover{
+    background-color: #E8DC6A;
+    color: #F2F4F1;
+    border-bottom: 3px solid #6EA62B;
+}
 /*le damos mejore diseño a los links*/
 .link{
     text-decoration: none;
