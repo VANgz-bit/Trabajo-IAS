@@ -15,124 +15,126 @@ Fecha: 03/04/2026
     <title>IAS</title>
 </head>
 <body>
-    <header class="header">
-        <h1 class="h1-principal">Instituto Asistencia social - <strong>IAS</strong></h1>
-        <h2 class="h2-principal">Organismo de Control de Juegos de Azar - Formosa</h2>
-        <nav class="nav_bar">
-            <a class="link" href="/index.html">Inicio</a>
-            <a class="link" href="/sobre-ias.html">Sobre el ias</a>
-            <a class="link" href="/funciones.html">Funciones</a>
-            <a class="link" href="/Contacto.html">Contacto</a>
-        </nav>
-    </header>
-    <main class="main">
-        <h2 class="Contacto-h2">Contactanos:</h2>
-        <section class="section-4">
-            <ul class="list">
-                <li class="list-item"><address>
-                <span>Información de contacto</span><br>
-                <span>Dirección</span>: San Martín 452, Planta Baja, Ciudad de Formosa, Provincia de Formosa, Argentina
-                </address></li>
-                <li class="list-item">
-                    <h4>Telefonos Celulares:</h4>
-                    <p>(0370) 4426-100 | (0370) 4426-101</p>
-                </li>
-                <li class="list-item">
-                    <h4>Correo Electronico: <a href="mailto:contacto@ias.gob.ar">contacto@ias.gob.ar<sub>↗</sub></a></h4> <!-- la etiqueta sub permite hacer que su contenido se vuelva un subindice-->
-                </li>
-            </ul>
-        </section>
+    <div class="contenedor">
+        <header class="header">
+            <h1 class="h1-principal">Instituto Asistencia social - <strong>IAS</strong></h1>
+            <h2 class="h2-principal">Organismo de Control de Juegos de Azar - Formosa</h2>
+            <nav class="nav_bar">
+                <a class="link" href="/index.html">Inicio</a>
+                <a class="link" href="/sobre-ias.html">Sobre el ias</a>
+                <a class="link" href="/funciones.html">Funciones</a>
+                <a class="link" href="/Contacto.html">Contacto</a>
+            </nav>
+        </header>
+        <main class="main">
+            <h2 class="Contacto-h2">Contactanos:</h2>
+            <section class="section-4">
+                <ul class="list">
+                    <li class="list-item"><address>
+                    <span>Información de contacto</span><br>
+                    <span>Dirección</span>: San Martín 452, Planta Baja, Ciudad de Formosa, Provincia de Formosa, Argentina
+                    </address></li>
+                    <li class="list-item">
+                        <h4>Telefonos Celulares:</h4>
+                        <p>(0370) 4426-100 | (0370) 4426-101</p>
+                    </li>
+                    <li class="list-item">
+                        <h4>Correo Electronico: <a href="mailto:contacto@ias.gob.ar">contacto@ias.gob.ar<sub>↗</sub></a></h4> <!-- la etiqueta sub permite hacer que su contenido se vuelva un subindice-->
+                    </li>
+                </ul>
+            </section>
 
-        <!-- ============================= desarrollo del Formulario ==================-->
-        
-        <h2 class="h2-formularios">Formulario de Consulta</h2>
-        <form action="#" method="post"> <!-- un formulario nos permite mandar informacion a un servidor de forma detallada y hacer saber nustro mensaje a un operador de dicha emoresa para mostrar nuestro disconforme, duda o consultas  -->
-            <label for="Nombre">Nombre y Apellido</label> <!-- el label nos permite hacer referencia a un input sin tener que tocar el campo de texto , es decir su referencia nos llevara al campo requerido   -->
-            <input type="text" id="Nombre" placeholder="John Doe" required>  <!-- la etiqueta input tiene varias funciones pero es vasicamente es un cuadro que recive informacion y la guarda , la informacion que recibe el input se dividide en varias con el text que es el basico hasta el mail que solo recibira un mail valido -->
-            <label for="email">Email</label> 
-            <input type="email" id="email"  placeholder="JohnDoe123@gmail.com" required> <!-- el atrubuto "Placeholder" deja un texto predefinido por el desarrollador para mostrar un texto de ejemplo dejando asi el campo mas intuitivo para el usuario 
+            <!-- ============================= desarrollo del Formulario ==================-->
             
-            El atributo required es un atributo booleano es decir que si esta en la etiqueta cumple un funcion especifica y si no esta no ejerce la funcion, en este caso si el campo o input esta vacio no nos dejara mandar el formulario 
-            -->
-            
-            <label for="tel">Telefono</label>
-            <input type="tel" id="tel" placeholder="54302211100" required>
+            <h2 class="h2-formularios">Formulario de Consulta</h2>
+            <form action="#" method="post"> <!-- un formulario nos permite mandar informacion a un servidor de forma detallada y hacer saber nustro mensaje a un operador de dicha emoresa para mostrar nuestro disconforme, duda o consultas  -->
+                <label for="Nombre">Nombre y Apellido</label> <!-- el label nos permite hacer referencia a un input sin tener que tocar el campo de texto , es decir su referencia nos llevara al campo requerido   -->
+                <input type="text" id="Nombre" placeholder="John Doe" required>  <!-- la etiqueta input tiene varias funciones pero es vasicamente es un cuadro que recive informacion y la guarda , la informacion que recibe el input se dividide en varias con el text que es el basico hasta el mail que solo recibira un mail valido -->
+                <label for="email">Email</label> 
+                <input type="email" id="email"  placeholder="JohnDoe123@gmail.com" required> <!-- el atrubuto "Placeholder" deja un texto predefinido por el desarrollador para mostrar un texto de ejemplo dejando asi el campo mas intuitivo para el usuario 
+                
+                El atributo required es un atributo booleano es decir que si esta en la etiqueta cumple un funcion especifica y si no esta no ejerce la funcion, en este caso si el campo o input esta vacio no nos dejara mandar el formulario 
+                -->
+                
+                <label for="tel">Telefono</label>
+                <input type="tel" id="tel" placeholder="54302211100" required>
 
-            <div class="contenedor-select">  <!--para tener un mejor control lo encerramos en un div a los elemntos(selectoption y label) para poder ubicarlos mejor sin afectar el layout -->
-                <label for="consulta">Motivo de Consulta</label>
-                <select id="consulta"> <!-- elselect nos permite tener una lista de opcines a marcar para ser mas preciso en el lo que se quiere declarar  -->
-                    <option value="1">Consulta General</option>  <!-- option es esa opcion que podemos seleccionar dependiedo nuestro posible caso -->
-                    <option value="2">Denuncia</option>
-                    <option value="3">Solicitud de Habilitacion</option> <!-- La etiqueta option tiene un valor por detras al cual se lo asocia luego desde el backend para saber a que hace referencia ese valor  -->
-                    <option value="4">Juego Responsable</option>
-                    <option value="5">Otro</option>
-                </select>
-            </div>
+                <div class="contenedor-select">  <!--para tener un mejor control lo encerramos en un div a los elemntos(selectoption y label) para poder ubicarlos mejor sin afectar el layout -->
+                    <label for="consulta">Motivo de Consulta</label>
+                    <select id="consulta"> <!-- elselect nos permite tener una lista de opcines a marcar para ser mas preciso en el lo que se quiere declarar  -->
+                        <option value="1">Consulta General</option>  <!-- option es esa opcion que podemos seleccionar dependiedo nuestro posible caso -->
+                        <option value="2">Denuncia</option>
+                        <option value="3">Solicitud de Habilitacion</option> <!-- La etiqueta option tiene un valor por detras al cual se lo asocia luego desde el backend para saber a que hace referencia ese valor  -->
+                        <option value="4">Juego Responsable</option>
+                        <option value="5">Otro</option>
+                    </select>
+                </div>
 
-            <label for="textarea">Mensaje</label> 
-            <textarea id="textarea" placeholder="Deje su mensajo aqui..."></textarea> <!-- es un area de texto en donde se puede escribir texto con cualquier libertad en el formulario se deja este cuadro para que el usuario sea mas descriptivo en su asunto -->
+                <label for="textarea">Mensaje</label> 
+                <textarea id="textarea" placeholder="Deje su mensajo aqui..."></textarea> <!-- es un area de texto en donde se puede escribir texto con cualquier libertad en el formulario se deja este cuadro para que el usuario sea mas descriptivo en su asunto -->
 
-            <div class="contenedor">
-                <button type="submit">Enviar</button> <!-- la etiqueta boton o button tiene la funcion de hacer acciones desde cualquier hambito en este caso enviar el formulario a un servidor o base de datos  -->
-            </div>
-        </form>
+                <div class="contenedor">
+                    <button type="submit">Enviar</button> <!-- la etiqueta boton o button tiene la funcion de hacer acciones desde cualquier hambito en este caso enviar el formulario a un servidor o base de datos  -->
+                </div>
+            </form>
 
-        <!-- ============================= fin desarrollo del Formulario ==================-->
+            <!-- ============================= fin desarrollo del Formulario ==================-->
 
-        <section class="contenedor-details">
-            <details>
-                <summary>Horarios de atención extendidos</summary>
-                <ul>
-                    <li>Lunes a viernes: 8:00 - 20:00</li>
-                    <li>Sábados: 9:00 - 14:00</li>
-                    <li>Domingos y feriados: cerrado</li>
-                </ul>
-            </details>
-            <details>
-                <summary>Preguntas frecuentes</summary>
-                <ul>
-                    <li>¿Cuánto tarda la respuesta? → 24 a 48 horas hábiles</li>
-                    <li>¿Puedo cancelar mi consulta? → Sí, con 24hs de anticipación</li>
-                    <li>¿Atienden de forma virtual? → Sí, por videollamada</li>
-                </ul>
-            </details>
+            <section class="contenedor-details">
+                <details>
+                    <summary>Horarios de atención extendidos</summary>
+                    <ul>
+                        <li>Lunes a viernes: 8:00 - 20:00</li>
+                        <li>Sábados: 9:00 - 14:00</li>
+                        <li>Domingos y feriados: cerrado</li>
+                    </ul>
+                </details>
+                <details>
+                    <summary>Preguntas frecuentes</summary>
+                    <ul>
+                        <li>¿Cuánto tarda la respuesta? → 24 a 48 horas hábiles</li>
+                        <li>¿Puedo cancelar mi consulta? → Sí, con 24hs de anticipación</li>
+                        <li>¿Atienden de forma virtual? → Sí, por videollamada</li>
+                    </ul>
+                </details>
 
-            <details>
-                <summary>Medios de contacto alternativos</summary>
-                <ul>
-                    <li>WhatsApp: +54 11 1234-5678</li>
-                    <li>Instagram: @empresa</li>
-                    <li>Facebook: /empresa</li>
-                </ul>
-            </details>
+                <details>
+                    <summary>Medios de contacto alternativos</summary>
+                    <ul>
+                        <li>WhatsApp: +54 11 1234-5678</li>
+                        <li>Instagram: @empresa</li>
+                        <li>Facebook: /empresa</li>
+                    </ul>
+                </details>
 
-            <details>
-                <summary>Sede central y sucursales</summary>
-                <ul>
-                    <li>Sede central: Av. Siempreviva 742, Buenos Aires</li>
-                    <li>Sucursal Norte: Calle Falsa 123, Rosario</li>
-                    <li>Sucursal Sur: Av. Principal 456, Córdoba</li>
-                </ul>
-            </details>
-        </section>
+                <details>
+                    <summary>Sede central y sucursales</summary>
+                    <ul>
+                        <li>Sede central: Av. Siempreviva 742, Buenos Aires</li>
+                        <li>Sucursal Norte: Calle Falsa 123, Rosario</li>
+                        <li>Sucursal Sur: Av. Principal 456, Córdoba</li>
+                    </ul>
+                </details>
+            </section>
 
-        <section class="section-img">
-            <article>
-                <h2>Podes encontrarnos en </h2>
-                <figure class="figure3">
-                    <a href="https://www.google.com/maps/place/Ias+Instituto+De+Asistencia+Social/@-26.1828346,-58.1814072,15.25z/data=!4m6!3m5!1s0x945ca5de21913563:0xf3e3a11ee1719bb5!8m2!3d-26.185176!4d-58.1662109!16s%2Fg%2F11lf6xjm_5?entry=ttu&g_ep=EgoyMDI2MDQwMS4wIKXMDSoASAFQAw%3D%3D" target="_blank">
-                        <img src="/assets/img/mapa.PNG" alt="Ver ubicación en Google Maps" width="100%">
-                    </a>
-                    <figcaption>Hacé click para abrir en Google Maps <sup>↗</sup></figcaption>
-                </figure>
-            </article>
-        </section>
-    </main>
-        <footer class="footer">
-            <p class="footer-texto">
-                <strong>© 2026 IAS</strong> - Todos los derechos reservados
-            </p>
-    </footer>
+            <section class="section-img">
+                <article>
+                    <h2>Podes encontrarnos en </h2>
+                    <figure class="figure3">
+                        <a href="https://www.google.com/maps/place/Ias+Instituto+De+Asistencia+Social/@-26.1828346,-58.1814072,15.25z/data=!4m6!3m5!1s0x945ca5de21913563:0xf3e3a11ee1719bb5!8m2!3d-26.185176!4d-58.1662109!16s%2Fg%2F11lf6xjm_5?entry=ttu&g_ep=EgoyMDI2MDQwMS4wIKXMDSoASAFQAw%3D%3D" target="_blank">
+                            <img src="/assets/img/mapa.PNG" alt="Ver ubicación en Google Maps" width="100%">
+                        </a>
+                        <figcaption>Hacé click para abrir en Google Maps <sup>↗</sup></figcaption>
+                    </figure>
+                </article>
+            </section>
+        </main>
+            <footer class="footer">
+                <p class="footer-texto">
+                    <strong>© 2026 IAS</strong> - Todos los derechos reservados
+                </p>
+        </footer>
+    </div>
 </body>
 </body>
 </html>
