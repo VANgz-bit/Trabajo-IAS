@@ -34,6 +34,7 @@ Descripción: Estilos generales para todas las páginas
     margin: 0;
     font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
     box-sizing: border-box;
+    overflow-wrap: break-word;
 }
 
 body{
@@ -142,7 +143,6 @@ body{
     border-radius: 10px;
     padding: 20px;
     box-shadow: 1px 0px 20px #7F9B6A;
-    position: relative; /*el aside de la pagina funciones se va a enganchar por esta caja para la posision absoluta*/
     background-color: #F2F4F1;
 }
 
@@ -257,8 +257,10 @@ td{
 
 /*====================== inicio desarrollo de la pagina (funciones) partes especificas*===============*/
 
-.contenedor-bloque{ /* contine todo el main excepto el aside para poder controla mejor ambas partes su despalzamiento horizontal*/
-    width: 60%;
+.main-2{
+    display: grid;
+    gap: 12px;
+    grid-template-columns: 2fr 1fr;
 }
 
 /*unicamente a este h2 le movemos a la dercha 12 px*/
@@ -269,6 +271,9 @@ td{
 /* le quitamos estilos predeterminados */
 .list{
     list-style: none;
+    display: grid;
+    grid-template-columns: 2fr 2fr;
+    gap: 20px;
 }
 
 /*a cada list que exista en esta pagina y las demas -> tendran el mismo diseño que esta lista*/
@@ -290,6 +295,9 @@ td{
 
 .list-o{
     padding: 10px;
+    display: grid;
+    grid-template-columns: 2fr 2fr;
+    gap: 20px;
 }
 
 .list-o li::marker{  /*le modificamos el color al color del enumerador del ol con un pseudo elemento*/
@@ -299,7 +307,7 @@ td{
 
 .figure2{
     width: 80%;
-    margin: auto;
+    margin: 10px auto;
 }
 
 .figure2 img{
@@ -309,22 +317,17 @@ td{
 
 /*=================== desarrollo aside =================*/
 
-/* movemos y le damos estilos al asi ademas de darle medidas*/
 .aside{
     border: 1px solid #2e2e2e13;
     background-color: #F2F4F1;
     border-radius: 10px;
     padding: 10px;
-    width: 32%;
-    height: 94%;
-    position: absolute; /*el aside va a depender de la posiscion del main */
-    right: 3%;
-    top: 3%;
-    overflow: auto;
 }
 
-.p-aside{
-    margin-bottom: 7px;
+.articulo-1{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
 }
 /*=================== fin desarrollo aside =================*/
 
