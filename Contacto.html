@@ -31,7 +31,7 @@ Fecha: 03/04/2026
         <main class="main">
             <h2 class="Contacto-h2">Contactanos:</h2>
             <section class="section-4">
-                <ul class="list">
+                <ul class="list-c">
                     <li class="list-item"><address>
                     <span>Información de contacto</span><br>
                     <span>Dirección</span>: San Martín 452, Planta Baja, Ciudad de Formosa, Provincia de Formosa, Argentina
@@ -49,19 +49,19 @@ Fecha: 03/04/2026
             <!-- ============================= desarrollo del Formulario ==================-->
             
             <h2 class="h2-formularios">Formulario de Consulta</h2>
-            <form action="#" method="post"> <!-- un formulario nos permite mandar informacion a un servidor de forma detallada y hacer saber nustro mensaje a un operador de dicha emoresa para mostrar nuestro disconforme, duda o consultas  -->
-                <label for="Nombre">Nombre y Apellido</label> <!-- el label nos permite hacer referencia a un input sin tener que tocar el campo de texto , es decir su referencia nos llevara al campo requerido   -->
-                <input type="text" id="Nombre" placeholder="John Doe" required>  <!-- la etiqueta input tiene varias funciones pero es vasicamente es un cuadro que recive informacion y la guarda , la informacion que recibe el input se dividide en varias con el text que es el basico hasta el mail que solo recibira un mail valido -->
-                <label for="email">Email</label> 
-                <input type="email" id="email"  placeholder="JohnDoe123@gmail.com" required> <!-- el atrubuto "Placeholder" deja un texto predefinido por el desarrollador para mostrar un texto de ejemplo dejando asi el campo mas intuitivo para el usuario 
-                
-                El atributo required es un atributo booleano es decir que si esta en la etiqueta cumple un funcion especifica y si no esta no ejerce la funcion, en este caso si el campo o input esta vacio no nos dejara mandar el formulario 
-                -->
-                
-                <label for="tel">Telefono</label>
-                <input type="tel" id="tel" placeholder="54302211100" required>
+            <div class="contenedor-form">
+                <form action="#" method="post"> <!-- un formulario nos permite mandar informacion a un servidor de forma detallada y hacer saber nustro mensaje a un operador de dicha emoresa para mostrar nuestro disconforme, duda o consultas  -->
+                    <label for="Nombre">Nombre y Apellido</label> <!-- el label nos permite hacer referencia a un input sin tener que tocar el campo de texto , es decir su referencia nos llevara al campo requerido   -->
+                    <input type="text" id="Nombre" placeholder="John Doe" required>  <!-- la etiqueta input tiene varias funciones pero es vasicamente es un cuadro que recive informacion y la guarda , la informacion que recibe el input se dividide en varias con el text que es el basico hasta el mail que solo recibira un mail valido -->
+                    <label for="email">Email</label> 
+                    <input type="email" id="email"  placeholder="JohnDoe123@gmail.com" required> <!-- el atrubuto "Placeholder" deja un texto predefinido por el desarrollador para mostrar un texto de ejemplo dejando asi el campo mas intuitivo para el usuario 
+                                
+                    El atributo required es un atributo booleano es decir que si esta en la etiqueta cumple un funcion especifica y si no esta no ejerce la funcion, en este caso si el campo o input esta vacio no nos dejara mandar el formulario 
+                                -->
+                                
+                    <label for="tel">Telefono</label>
+                    <input type="tel" id="tel" placeholder="54302211100" required>
 
-                <div class="contenedor-select">  <!--para tener un mejor control lo encerramos en un div a los elemntos(selectoption y label) para poder ubicarlos mejor sin afectar el layout -->
                     <label for="consulta">Motivo de Consulta</label>
                     <select id="consulta"> <!-- elselect nos permite tener una lista de opcines a marcar para ser mas preciso en el lo que se quiere declarar  -->
                         <option value="1">Consulta General</option>  <!-- option es esa opcion que podemos seleccionar dependiedo nuestro posible caso -->
@@ -70,15 +70,14 @@ Fecha: 03/04/2026
                         <option value="4">Juego Responsable</option>
                         <option value="5">Otro</option>
                     </select>
-                </div>
+                    <label for="textarea">Mensaje</label> 
+                    <textarea id="textarea" placeholder="Deje su mensajo aqui..."></textarea> <!-- es un area de texto en donde se puede escribir texto con cualquier libertad en el formulario se deja este cuadro para que el usuario sea mas descriptivo en su asunto -->
 
-                <label for="textarea">Mensaje</label> 
-                <textarea id="textarea" placeholder="Deje su mensajo aqui..."></textarea> <!-- es un area de texto en donde se puede escribir texto con cualquier libertad en el formulario se deja este cuadro para que el usuario sea mas descriptivo en su asunto -->
-
-                <div class="contenedor-btn">
-                    <button type="submit">Enviar</button> <!-- la etiqueta boton o button tiene la funcion de hacer acciones desde cualquier hambito en este caso enviar el formulario a un servidor o base de datos  -->
-                </div>
-            </form>
+                    <div class="contenedor-btn">
+                        <button type="submit">Enviar</button> <!-- la etiqueta boton o button tiene la funcion de hacer acciones desde cualquier hambito en este caso enviar el formulario a un servidor o base de datos  -->
+                    </div>
+                </form>
+            </div>
 
             <!-- ============================= fin desarrollo del Formulario ==================-->
 
