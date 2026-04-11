@@ -397,7 +397,7 @@ textarea{
     text-align: start;
 }
 
-.contenedor{ /*contenedor del boton para tener mas control sin desborde */
+.contenedor-btn{ /*contenedor del boton para tener mas control sin desborde */
     width: 100%;
     text-align: end;
 }
