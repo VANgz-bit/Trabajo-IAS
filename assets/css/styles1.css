@@ -322,12 +322,26 @@ td{
     background-color: #F2F4F1;
     border-radius: 10px;
     padding: 10px;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: column;
 }
 
 .articulo-1{
     display: flex;
     flex-direction: column;
     gap: 20px;
+}
+
+.cont-img-aside {
+    width: 100%; 
+    padding: 10px;
+}
+
+.cont-img-aside img {
+    width: 100%;
+    height: 250px;
+    border-radius: 8px;
 }
 /*=================== fin desarrollo aside =================*/
 
